@@ -1,0 +1,63 @@
+{
+  "navbar": {
+    "jobs": "Jobs",
+    "rooms": "Rooms/PG",
+    "login": "Login / Register",
+    "dashboard": "Dashboard",
+    "logout": "Logout"
+  },
+  "hero": {
+    "title_jobs": "Dream Job",
+    "title_rooms": "Perfect Room",
+    "find_next": "Find Your Next",
+    "subtitle_jobs": "Thousands of employers are searching for candidates like you.",
+    "subtitle_rooms": "Discover comfortable living spaces tailored to your needs.",
+    "tab_jobs": "Jobs",
+    "tab_rooms": "Rooms/PG",
+    "placeholder_jobs": "Job title, keywords, or company",
+    "placeholder_rooms": "Room type (e.g. 1BHK, PG)",
+    "placeholder_location": "City, locality or zip code",
+    "search": "Search"
+  },
+  "howItWorks": {
+    "title": "How Rozgar Mitra Works",
+    "step1_title": "Create an Account",
+    "step1_desc": "Sign up and set up your profile or dashboard in minutes.",
+    "step2_title": "Search & Filter",
+    "step2_desc": "Find the perfect job or room using our advanced filters.",
+    "step3_title": "Apply or Contact",
+    "step3_desc": "Connect directly with employers or property owners."
+  },
+  "footer": {
+    "description": "Connecting talent with opportunity and seekers with homes.",
+    "links": "Quick Links",
+    "contact": "Contact Us"
+  },
+  "jobs": {
+    "title": "Find Your Dream Job",
+    "subtitle": "Browse thousands of job openings and apply with one click.",
+    "filters": "Filters",
+    "keyword": "Job Title or Keyword",
+    "location": "Location",
+    "type": "Job Type",
+    "all_types": "All Types",
+    "jobs_found": "{{count}} Jobs Found",
+    "loading": "Loading jobs...",
+    "apply": "Apply",
+    "view_details": "View Details"
+  },
+  "rooms": {
+    "title": "Find Your Perfect Space",
+    "subtitle": "Discover comfortable rooms, PGs, and apartments tailored to your needs.",
+    "filters": "Filters",
+    "location": "Location",
+    "type": "Room Type",
+    "gender": "Gender Preference",
+    "all_types": "All Types",
+    "any": "Any",
+    "rooms_found": "{{count}} Rooms Found",
+    "loading": "Loading rooms...",
+    "contact_owner": "Contact Owner",
+    "view_details": "View Details"
+  }
+}

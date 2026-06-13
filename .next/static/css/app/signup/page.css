@@ -1,0 +1,292 @@
+/*!**************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/app/login/login.module.css ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************/
+.login_main__sJRds {
+  flex: 1 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-color);
+  padding: 2rem;
+}
+
+.login_container__kitvQ {
+  background: var(--white);
+  padding: 3rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 450px;
+}
+
+.login_header__6nr4p {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.login_header__6nr4p h1 {
+  font-size: 2rem;
+  color: var(--primary-blue);
+  margin-bottom: 0.5rem;
+}
+
+.login_header__6nr4p p {
+  color: var(--text-secondary);
+}
+
+.login_form__NY6Qf {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.login_inputGroup__WNCug {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.login_inputGroup__WNCug label {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+.login_inputGroup__WNCug input {
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: var(--font-main);
+}
+
+.login_inputGroup__WNCug input:focus {
+  border-color: var(--primary-blue);
+}
+
+.login_submitBtn__Pg_et {
+  background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+  color: var(--white);
+  padding: 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin-top: 1rem;
+}
+
+.login_submitBtn__Pg_et:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(15, 76, 129, 0.2);
+}
+
+.login_submitBtn__Pg_et:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.login_error__wxSLK {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 0.8rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.login_redirect__2tbd1 {
+  text-align: center;
+  margin-top: 1rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.login_redirect__2tbd1 a {
+  color: var(--primary-green);
+  font-weight: 600;
+}
+
+.login_redirect__2tbd1 a:hover {
+  text-decoration: underline;
+}
+
+/*!****************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/Footer.module.css ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************/
+.Footer_footer__UaG1g {
+  background-color: var(--primary-blue);
+  color: var(--white);
+  padding: 4rem 2rem 1rem;
+}
+
+.Footer_container__Z8cUU {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-gap: 2rem;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.Footer_brand___zP6t h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.Footer_brand___zP6t span {
+  color: var(--primary-green);
+}
+
+.Footer_brand___zP6t p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.95rem;
+}
+
+.Footer_links__oDyjI h4, .Footer_contact__Qek_T h4 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.Footer_links__oDyjI ul {
+  list-style: none;
+  padding: 0;
+}
+
+.Footer_links__oDyjI li {
+  margin-bottom: 0.8rem;
+}
+
+.Footer_links__oDyjI a {
+  color: rgba(255, 255, 255, 0.8);
+  transition: color 0.3s;
+}
+
+.Footer_links__oDyjI a:hover {
+  color: var(--primary-green);
+}
+
+.Footer_contact__Qek_T p {
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 0.8rem;
+}
+
+.Footer_bottom__O5rKs {
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.9rem;
+}
+
+/*!****************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/Navbar.module.css ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************/
+.Navbar_navbar__fk_p7 {
+  background-color: var(--white);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.Navbar_container__R6vwY {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.Navbar_logo__UM0Ax a {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-blue);
+  letter-spacing: -0.5px;
+}
+
+.Navbar_logo__UM0Ax span {
+  color: var(--primary-green);
+}
+
+.Navbar_navLinks__F_HK7 {
+  display: flex;
+  gap: 2rem;
+}
+
+.Navbar_navLink__id1IU {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: color 0.2s ease;
+  position: relative;
+}
+
+.Navbar_navLink__id1IU:hover {
+  color: var(--primary-blue);
+}
+
+.Navbar_navLink__id1IU::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: var(--primary-blue);
+  transition: width 0.3s ease;
+}
+
+.Navbar_navLink__id1IU:hover::after {
+  width: 100%;
+}
+
+.Navbar_actions__1ikpw {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.Navbar_langToggle__VuKwq {
+  background: transparent;
+  border: 1px solid var(--border-color);
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: all 0.2s;
+}
+
+.Navbar_langToggle__VuKwq:hover {
+  border-color: var(--primary-blue);
+  color: var(--primary-blue);
+  background-color: rgba(15, 76, 129, 0.05);
+}
+
+.Navbar_loginBtn__0l_JL {
+  background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+  color: var(--white);
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 6px rgba(15, 76, 129, 0.2);
+}
+
+.Navbar_loginBtn__0l_JL:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(15, 76, 129, 0.3);
+}
+
+@media (max-width: 768px) {
+  .Navbar_navLinks__F_HK7 {
+    display: none;
+  }
+}
+

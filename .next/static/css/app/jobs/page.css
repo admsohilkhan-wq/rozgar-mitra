@@ -1,0 +1,384 @@
+/*!****************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/Navbar.module.css ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************/
+.Navbar_navbar__fk_p7 {
+  background-color: var(--white);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.Navbar_container__R6vwY {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.Navbar_logo__UM0Ax a {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-blue);
+  letter-spacing: -0.5px;
+}
+
+.Navbar_logo__UM0Ax span {
+  color: var(--primary-green);
+}
+
+.Navbar_navLinks__F_HK7 {
+  display: flex;
+  gap: 2rem;
+}
+
+.Navbar_navLink__id1IU {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: color 0.2s ease;
+  position: relative;
+}
+
+.Navbar_navLink__id1IU:hover {
+  color: var(--primary-blue);
+}
+
+.Navbar_navLink__id1IU::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: var(--primary-blue);
+  transition: width 0.3s ease;
+}
+
+.Navbar_navLink__id1IU:hover::after {
+  width: 100%;
+}
+
+.Navbar_actions__1ikpw {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.Navbar_langToggle__VuKwq {
+  background: transparent;
+  border: 1px solid var(--border-color);
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: all 0.2s;
+}
+
+.Navbar_langToggle__VuKwq:hover {
+  border-color: var(--primary-blue);
+  color: var(--primary-blue);
+  background-color: rgba(15, 76, 129, 0.05);
+}
+
+.Navbar_loginBtn__0l_JL {
+  background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+  color: var(--white);
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 6px rgba(15, 76, 129, 0.2);
+}
+
+.Navbar_loginBtn__0l_JL:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(15, 76, 129, 0.3);
+}
+
+@media (max-width: 768px) {
+  .Navbar_navLinks__F_HK7 {
+    display: none;
+  }
+}
+
+/*!****************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/Footer.module.css ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************/
+.Footer_footer__UaG1g {
+  background-color: var(--primary-blue);
+  color: var(--white);
+  padding: 4rem 2rem 1rem;
+}
+
+.Footer_container__Z8cUU {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-gap: 2rem;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.Footer_brand___zP6t h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.Footer_brand___zP6t span {
+  color: var(--primary-green);
+}
+
+.Footer_brand___zP6t p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.95rem;
+}
+
+.Footer_links__oDyjI h4, .Footer_contact__Qek_T h4 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.Footer_links__oDyjI ul {
+  list-style: none;
+  padding: 0;
+}
+
+.Footer_links__oDyjI li {
+  margin-bottom: 0.8rem;
+}
+
+.Footer_links__oDyjI a {
+  color: rgba(255, 255, 255, 0.8);
+  transition: color 0.3s;
+}
+
+.Footer_links__oDyjI a:hover {
+  color: var(--primary-green);
+}
+
+.Footer_contact__Qek_T p {
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 0.8rem;
+}
+
+.Footer_bottom__O5rKs {
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.9rem;
+}
+
+/*!************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/app/jobs/jobs.module.css ***!
+  \************************************************************************************************************************************************************************************************************************************************************************/
+.jobs_main__GhbgB {
+  flex: 1 1;
+  background-color: var(--bg-color);
+  padding-bottom: 4rem;
+}
+
+.jobs_header__7MTDo {
+  background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+  color: var(--white);
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.jobs_header__7MTDo h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.jobs_container__Rg57x {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.jobs_content__rp9VA {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+  padding: 0 2rem;
+}
+
+.jobs_sidebar__qeKIH {
+  width: 300px;
+  flex-shrink: 0;
+}
+
+.jobs_filterBox__lvb5S {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  position: -webkit-sticky;
+  position: sticky;
+  top: 100px;
+}
+
+.jobs_filterBox__lvb5S h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--primary-blue);
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+}
+
+.jobs_filterGroup__oFqoJ {
+  margin-bottom: 1.5rem;
+}
+
+.jobs_filterGroup__oFqoJ label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+}
+
+.jobs_inputWrapper__aoDxr {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 0.5rem 0.8rem;
+  background: var(--white);
+}
+
+.jobs_inputWrapper__aoDxr svg {
+  color: var(--text-secondary);
+  margin-right: 0.5rem;
+}
+
+.jobs_inputWrapper__aoDxr input, .jobs_filterGroup__oFqoJ select {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  background: transparent;
+}
+
+.jobs_filterGroup__oFqoJ select {
+  border: 1px solid var(--border-color);
+  padding: 0.6rem;
+  border-radius: 8px;
+}
+
+.jobs_results__4ljRg {
+  flex: 1 1;
+}
+
+.jobs_resultsHeader__WZ6gl {
+  margin-bottom: 1.5rem;
+}
+
+.jobs_resultsHeader__WZ6gl h2 {
+  font-size: 1.5rem;
+  color: var(--text-primary);
+}
+
+.jobs_loading__HXtWG {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-secondary);
+}
+
+.jobs_jobList__7Gn9m {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.jobs_jobCard__XV9td {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border: 1px solid transparent;
+  transition: all 0.2s;
+}
+
+.jobs_jobCard__XV9td:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+  border-color: var(--primary-blue);
+}
+
+.jobs_jobMain__milTp h3 {
+  font-size: 1.2rem;
+  color: var(--primary-blue);
+  margin-bottom: 0.3rem;
+}
+
+.jobs_company__EgDYm {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.jobs_tags__SNVAH {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.jobs_tag__aILWU {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  background: var(--bg-color);
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+}
+
+.jobs_applyBtn__9TRZV {
+  background: var(--primary-green);
+  color: var(--white);
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.jobs_applyBtn__9TRZV:hover {
+  background: var(--secondary-green);
+}
+
+@media (max-width: 768px) {
+  .jobs_content__rp9VA {
+    flex-direction: column;
+  }
+  .jobs_sidebar__qeKIH {
+    width: 100%;
+  }
+  .jobs_jobCard__XV9td {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .jobs_jobAction__zaACv {
+    width: 100%;
+  }
+  .jobs_applyBtn__9TRZV {
+    width: 100%;
+  }
+}
+

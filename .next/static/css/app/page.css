@@ -1,0 +1,741 @@
+/*!****************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/Footer.module.css ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************/
+.Footer_footer__UaG1g {
+  background-color: var(--primary-blue);
+  color: var(--white);
+  padding: 4rem 2rem 1rem;
+}
+
+.Footer_container__Z8cUU {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-gap: 2rem;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.Footer_brand___zP6t h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.Footer_brand___zP6t span {
+  color: var(--primary-green);
+}
+
+.Footer_brand___zP6t p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.95rem;
+}
+
+.Footer_links__oDyjI h4, .Footer_contact__Qek_T h4 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.Footer_links__oDyjI ul {
+  list-style: none;
+  padding: 0;
+}
+
+.Footer_links__oDyjI li {
+  margin-bottom: 0.8rem;
+}
+
+.Footer_links__oDyjI a {
+  color: rgba(255, 255, 255, 0.8);
+  transition: color 0.3s;
+}
+
+.Footer_links__oDyjI a:hover {
+  color: var(--primary-green);
+}
+
+.Footer_contact__Qek_T p {
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 0.8rem;
+}
+
+.Footer_bottom__O5rKs {
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.9rem;
+}
+
+/*!*********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/HeroSection.module.css ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************/
+.HeroSection_hero__LcTg9 {
+  position: relative;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-color);
+  overflow: hidden;
+}
+
+.HeroSection_backgroundGlow__AXH1_ {
+  position: absolute;
+  top: -20%;
+  left: -10%;
+  width: 60%;
+  height: 80%;
+  background: radial-gradient(circle, rgba(46,204,113,0.15) 0%, rgba(255,255,255,0) 70%);
+  z-index: 0;
+}
+
+.HeroSection_hero__LcTg9::after {
+  content: '';
+  position: absolute;
+  bottom: -20%;
+  right: -10%;
+  width: 60%;
+  height: 80%;
+  background: radial-gradient(circle, rgba(15,76,129,0.1) 0%, rgba(255,255,255,0) 70%);
+  z-index: 0;
+}
+
+.HeroSection_container__gqpWC {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.HeroSection_content__7Lf9F {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.HeroSection_title__kiiC4 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.HeroSection_highlight__d3FjQ {
+  color: var(--primary-blue);
+  background: linear-gradient(to right, var(--primary-blue), var(--primary-green));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.HeroSection_subtitle__gJ3T4 {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+  margin-bottom: 3rem;
+}
+
+.HeroSection_searchBox___PFKx {
+  background: var(--white);
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  padding: 0.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px);
+}
+
+.HeroSection_tabs__pJElP {
+  display: flex;
+  margin-bottom: 0.5rem;
+  padding: 0.5rem 1rem;
+}
+
+.HeroSection_tab__pYJ9_ {
+  background: none;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  position: relative;
+  transition: color 0.3s;
+}
+
+.HeroSection_tab__pYJ9_:hover {
+  color: var(--primary-blue);
+}
+
+.HeroSection_activeTab__e6Zuo {
+  color: var(--primary-blue);
+}
+
+.HeroSection_activeTab__e6Zuo::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--primary-blue);
+  border-radius: 3px 3px 0 0;
+}
+
+.HeroSection_searchForm__q5O1l {
+  display: flex;
+  align-items: center;
+  background: var(--white);
+  border-radius: 12px;
+  padding: 0.5rem;
+  border: 1px solid var(--border-color);
+}
+
+.HeroSection_inputGroup__aWxkD {
+  display: flex;
+  align-items: center;
+  flex: 1 1;
+  padding: 0.5rem 1rem;
+}
+
+.HeroSection_icon__bzI1c {
+  color: var(--text-secondary);
+  margin-right: 0.75rem;
+}
+
+.HeroSection_input__qlobo {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 1rem;
+  font-family: var(--font-main);
+  color: var(--text-primary);
+}
+
+.HeroSection_input__qlobo::placeholder {
+  color: #a0a0a0;
+}
+
+.HeroSection_divider__CoKLV {
+  width: 1px;
+  height: 24px;
+  background-color: var(--border-color);
+  margin: 0 0.5rem;
+}
+
+.HeroSection_searchBtn__ZxD9p {
+  background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+  color: var(--white);
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.HeroSection_searchBtn__ZxD9p:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(15, 76, 129, 0.25);
+}
+
+@media (max-width: 768px) {
+  .HeroSection_title__kiiC4 {
+    font-size: 2.5rem;
+  }
+  .HeroSection_searchForm__q5O1l {
+    flex-direction: column;
+    border: none;
+    gap: 0.5rem;
+  }
+  .HeroSection_inputGroup__aWxkD {
+    width: 100%;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+  }
+  .HeroSection_divider__CoKLV {
+    display: none;
+  }
+  .HeroSection_searchBtn__ZxD9p {
+    width: 100%;
+  }
+}
+
+/*!*********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/JobListings.module.css ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************/
+.JobListings_section__bHETW {
+  padding: 5rem 2rem;
+  background-color: var(--white);
+}
+
+.JobListings_container__XKAmq {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.JobListings_header__lQnCO {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 3rem;
+  border-bottom: 2px solid var(--bg-color);
+  padding-bottom: 1rem;
+}
+
+.JobListings_title__2Meqx {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--primary-blue);
+}
+
+.JobListings_viewAll__1t84E {
+  color: var(--primary-green);
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+
+.JobListings_viewAll__1t84E:hover {
+  transform: translateX(4px);
+}
+
+.JobListings_grid__defVi {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-gap: 2rem;
+  gap: 2rem;
+}
+
+.JobListings_card__Z_avj {
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.JobListings_card__Z_avj:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+  border-color: var(--primary-green);
+}
+
+.JobListings_cardHeader__TJO3E {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+}
+
+.JobListings_jobTitle__k2AMg {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.3;
+  flex: 1 1;
+  padding-right: 1rem;
+}
+
+.JobListings_badge__08Ide {
+  background: rgba(46, 204, 113, 0.15);
+  color: var(--secondary-green);
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.JobListings_company__JxnnK {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.2rem;
+  font-weight: 500;
+}
+
+.JobListings_details__laOGn {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.JobListings_detailItem__wNrxA {
+  display: flex;
+  align-items: center;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.JobListings_detailItem__wNrxA svg {
+  margin-right: 0.5rem;
+  color: var(--primary-blue);
+}
+
+.JobListings_applyBtn__8m6Zg {
+  width: 100%;
+  background-color: transparent;
+  color: var(--primary-blue);
+  border: 2px solid var(--primary-blue);
+  padding: 0.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.JobListings_card__Z_avj:hover .JobListings_applyBtn__8m6Zg {
+  background-color: var(--primary-blue);
+  color: var(--white);
+}
+
+/*!****************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/Navbar.module.css ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************/
+.Navbar_navbar__fk_p7 {
+  background-color: var(--white);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.Navbar_container__R6vwY {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.Navbar_logo__UM0Ax a {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-blue);
+  letter-spacing: -0.5px;
+}
+
+.Navbar_logo__UM0Ax span {
+  color: var(--primary-green);
+}
+
+.Navbar_navLinks__F_HK7 {
+  display: flex;
+  gap: 2rem;
+}
+
+.Navbar_navLink__id1IU {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: color 0.2s ease;
+  position: relative;
+}
+
+.Navbar_navLink__id1IU:hover {
+  color: var(--primary-blue);
+}
+
+.Navbar_navLink__id1IU::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: var(--primary-blue);
+  transition: width 0.3s ease;
+}
+
+.Navbar_navLink__id1IU:hover::after {
+  width: 100%;
+}
+
+.Navbar_actions__1ikpw {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.Navbar_langToggle__VuKwq {
+  background: transparent;
+  border: 1px solid var(--border-color);
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: all 0.2s;
+}
+
+.Navbar_langToggle__VuKwq:hover {
+  border-color: var(--primary-blue);
+  color: var(--primary-blue);
+  background-color: rgba(15, 76, 129, 0.05);
+}
+
+.Navbar_loginBtn__0l_JL {
+  background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+  color: var(--white);
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 6px rgba(15, 76, 129, 0.2);
+}
+
+.Navbar_loginBtn__0l_JL:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(15, 76, 129, 0.3);
+}
+
+@media (max-width: 768px) {
+  .Navbar_navLinks__F_HK7 {
+    display: none;
+  }
+}
+
+/*!**********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/RoomListings.module.css ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************/
+.RoomListings_section__ssLJc {
+  padding: 5rem 2rem;
+  background-color: var(--bg-color);
+}
+
+.RoomListings_container__uMAti {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.RoomListings_header__LFmHJ {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 3rem;
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 1rem;
+}
+
+.RoomListings_title__RqDs6 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--primary-blue);
+}
+
+.RoomListings_viewAll__waGgZ {
+  color: var(--primary-green);
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+
+.RoomListings_viewAll__waGgZ:hover {
+  transform: translateX(4px);
+}
+
+.RoomListings_grid__DstEt {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  grid-gap: 2rem;
+  gap: 2rem;
+}
+
+.RoomListings_card__7fFLl {
+  background: var(--white);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.RoomListings_card__7fFLl:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  border-color: var(--primary-blue);
+}
+
+.RoomListings_imagePlaceholder__3Q17d {
+  height: 200px;
+  background: linear-gradient(135deg, #e0e0e0, #f5f5f5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.RoomListings_imageText__mikWR {
+  color: #999;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+.RoomListings_priceTag__du8sQ {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background-color: var(--primary-green);
+  color: var(--white);
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.RoomListings_cardContent__t2W_L {
+  padding: 1.5rem;
+}
+
+.RoomListings_cardHeader__sgewm {
+  margin-bottom: 1rem;
+}
+
+.RoomListings_roomTitle__7wzzw {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.RoomListings_details__iIjay {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 1.2rem;
+}
+
+.RoomListings_detailItem__EumWo {
+  display: flex;
+  align-items: center;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.RoomListings_detailItem__EumWo svg {
+  margin-right: 0.5rem;
+  color: var(--primary-blue);
+}
+
+.RoomListings_amenities__2JQxw {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.RoomListings_amenityBadge__XPnxp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: rgba(15, 76, 129, 0.05);
+  color: var(--primary-blue);
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.RoomListings_actions__MPaMg {
+  display: flex;
+  gap: 1rem;
+}
+
+.RoomListings_contactBtn__tGzTl {
+  flex: 1 1;
+  background-color: var(--primary-blue);
+  color: var(--white);
+  border: none;
+  padding: 0.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.RoomListings_contactBtn__tGzTl:hover {
+  background-color: var(--secondary-blue);
+  transform: translateY(-2px);
+}
+
+/*!********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/HowItWorks.module.css ***!
+  \********************************************************************************************************************************************************************************************************************************************************************************/
+.HowItWorks_section__Qonrr {
+  padding: 5rem 2rem;
+  background-color: var(--white);
+  border-top: 1px solid var(--border-color);
+}
+
+.HowItWorks_container__IQKnA {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.HowItWorks_title__ZTEiQ {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4rem;
+}
+
+.HowItWorks_steps__QH1F2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-gap: 3rem;
+  gap: 3rem;
+  position: relative;
+}
+
+.HowItWorks_step__JLruV {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.HowItWorks_iconBox__qWsUo {
+  width: 80px;
+  height: 80px;
+  background: rgba(15, 76, 129, 0.05);
+  color: var(--primary-blue);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  transition: transform 0.3s;
+}
+
+.HowItWorks_step__JLruV:hover .HowItWorks_iconBox__qWsUo {
+  transform: scale(1.1);
+  background: var(--primary-blue);
+  color: var(--white);
+}
+
+.HowItWorks_step__JLruV h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.HowItWorks_step__JLruV p {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .HowItWorks_title__ZTEiQ {
+    font-size: 2rem;
+    margin-bottom: 3rem;
+  }
+}
+
